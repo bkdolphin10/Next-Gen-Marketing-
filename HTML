@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NextGen Marketing</title>
+<style>
+    /* General Styles */
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f4f6f8;
+        color: #333;
+        scroll-behavior: smooth;
+    }
+    a {
+        text-decoration: none;
+        color: inherit;
+    }
+    /* Header */
+    header {
+        background: linear-gradient(90deg, #2563eb, #1e40af);
+        color: #fff;
+        text-align: center;
+        padding: 80px 20px;
+    }
+    header h1 {
+        font-size: 3em;
+        margin-bottom: 10px;
+    }
+    header p {
+        font-size: 1.3em;
+        margin-bottom: 20px;
+    }
+    header button {
+        background: #fff;
+        color: #1e40af;
+        border: none;
+        padding: 15px 30px;
+        font-size: 1em;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    header button:hover {
+        background: #f0f0f0;
+    }
+
+    /* Navigation */
+    nav {
+        position: sticky;
+        top: 0;
+        background: #1e3a8a;
+        display: flex;
+        justify-content: center;
+        z-index: 1000;
+    }
+    nav a {
+        color: white;
+        padding: 15px 25px;
+        font-weight: bold;
+        display: inline-block;
+    }
+    nav a:hover {
+        background: #2563eb;
+        border-radius: 5px;
+    }
+
+    /* Sections */
+    section {
+        padding: 60px 20px;
+        max-width: 1200px;
+        margin: auto;
+    }
+    section h2 {
+        text-align: center;
+        margin-bottom: 40px;
+        font-size: 2.2em;
+        color: #1e3a8a;
+    }
+
+    /* Cards */
+    .grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        justify-content: center;
+    }
+    .card {
+        background: #fff;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        flex: 1 1 300px;
+        max-width: 350px;
+        text-align: center;
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+    }
+    .card h3 {
+        margin-bottom: 15px;
+        color: #1e3a8a;
+    }
+    .card p {
+        color: #555;
+    }
+    .card a {
+        color: #2563eb;
+        font-weight: bold;
+    }
+    .card a:hover {
+        text-decoration: underline;
+    }
+
+    /* Form */
+    form {
+        max-width: 500px;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+    }
+    input, textarea {
+        padding: 12px;
+        margin-bottom: 15px;
+        border-radius: 10px;
+        border: 1px solid #ccc;
+        font-size: 1em;
+    }
+    button.submit-btn {
+        background: #2563eb;
+        color: white;
+        border: none;
+        padding: 15px;
+        border-radius: 10px;
+        font-size: 1em;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    button.submit-btn:hover {
+        background: #1e40af;
+    }
+
+    /* Footer */
+    footer {
+        background: #1e3a8a;
+        color: white;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .grid {
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>NextGen Marketing</h1>
+    <p>Empowering students and small businesses with AI marketing tools</p>
+    <button onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">Get Started</button>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="#demo">Demo</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About NextGen Marketing</h2>
+    <p>NextGen Marketing is a nonprofit passion project founded by Brady Kotler. Our mission is to help students and small businesses use AI-powered tools to create marketing campaigns. We provide AI-generated content, templates, and guides to make digital marketing simple, effective, and accessible.</p>
+</section>
+
+<section id="features">
+    <h2>Features</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>AI Content Generator</h3>
+            <p>Generate social media posts, ads, and newsletters automatically.</p>
+        </div>
+        <div class="card">
+            <h3>Marketing Templates</h3>
+            <p>Download free templates for emails, graphics, and campaigns.</p>
+        </div>
+        <div class="card">
+            <h3>Step-by-Step Guides</h3>
+            <p>Follow simple guides to plan and run campaigns effectively.</p>
+        </div>
+        <div class="card">
+            <h3>Analytics Tips</h3>
+            <p>Learn how to measure engagement and optimize results.</p>
+        </div>
+    </div>
+</section>
+
+<section id="demo">
+    <h2>Interactive Demo</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Try AI Content Generator</h3>
+            <p>See a demo on OpenAI Playground: <a href="https://platform.openai.com/playground" target="_blank">Click Here</a></p>
+        </div>
+        <div class="card">
+            <h3>Marketing Templates</h3>
+            <p>Download free templates: <a href="https://docs.google.com/document/" target="_blank">Click Here</a></p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Brady</h2>
+    <p>Have questions or ideas? Fill out the form below:</p>
+    <!-- Embedded Google Form -->
+    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfD8cVdO6NqjXQW2lE3nNjmZf8Hf8N8x6G5R4P9M4s2r8iXg/viewform?embedded=true" width="100%" height="600" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+</section>
+
+<footer>
+    &copy; 2025 NextGen Marketing | Created by Brady Kotler
+</footer>
+
+</body>
+</html>
